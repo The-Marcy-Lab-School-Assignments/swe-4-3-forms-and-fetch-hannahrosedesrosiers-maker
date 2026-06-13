@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokeCatch</title>
+  </head>
+  <body>
+    <main>
+      <h1>PokeCatch</h1>
+
+      <form id="capture-form">
+        <h2>Capture a Pokemon</h2>
+        <div>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div>
+          <label for="types">Types</label>
+          <input id="types" name="types" type="text" required />
+        </div>
+        <div class="checkbox-row">
+          <input id="isFavorite" name="isFavorite" type="checkbox" />
+          <label for="isFavorite">Favorite</label>
+        </div>
+        <button type="submit">Capture Pokemon</button>
+      </form>
+
+      <p id="error"></p>
+      <p id="success"></p>
+
+      <section>
+        <h2>Discovered Pokemon</h2>
+        <button id="discover-button" type="button">Discover Pokemon</button>
+        <ul id="discovered-list"></ul>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
